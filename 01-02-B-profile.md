@@ -23,13 +23,35 @@ Once you have a full account, the following options can be accessed through the
   [Follow certain topics, people and portals](#follow).
 
 * Settings  
-  [Manage your notification settings](#settings).
+  [Manage your notification settings](#settings) and password.
 
 * Trash  
   If you had deleted an exposition in your profile, you can restore it here (if
   it was deleted less than 30 days ago).
 
 <a id="profile-structure"></a>
+
+
+
+## Profile Settings and Security
+
+### Second Factor Authentification (2FA)
+
+Portal admins need to set up a second factor authentication (2FA code). The reasoning is that this will prevent unauthorized access if your email account or password is compromised. 
+
+Once enabled, in addition to your password, you will be asked for a 6-digit code when you log in. You can get the code from an app on your mobile device.
+
+__setting up 2fa__:
+
+The first time you access your admin account, you will be asked to validate yourself through an email confirmation code. After this, you will see instructions to set up a authenticator app with a QR code that you scan with the app.
+
+If you do not have an authenticator app yet, here are some suggestions:
+
+* 2FAS <https://2fas.com/about-us/> (Open Source, non-profit, local storage)
+* Proton <https://proton.me/authenticator> (EU-based, iOS & Android)
+* Aegis (Android)
+
+But you can also use __Apple Passwords__ or __Google Authenticator__ if you are already using that. We advice you keep proper backups of your second factor. 
 
 ## Your Profile Page {#profile-page}
 
