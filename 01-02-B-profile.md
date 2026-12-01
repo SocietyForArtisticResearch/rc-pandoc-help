@@ -37,13 +37,25 @@ Once you have a full account, the following options can be accessed through the
 
 ### Second Factor Authentification (2FA)
 
-Portal admins need to set up a second factor authentication (2FA code). The reasoning is that this will prevent unauthorized access if your email account or password is compromised. 
+Portal admins need to set up a second factor authentication (2FA code). This will prevent unauthorized access if your email account or password is compromized. 
 
-Once enabled, in addition to your password, you will be asked for a 6-digit code when you log in. You can get the code from an app on your mobile device.
+Once enabled, in addition to your password, you will be asked for a 6-digit code when you log in. You can get the code from an app on your mobile device, which you will have to set up once.
 
 __setting up 2fa__:
 
-The first time you access your admin account, you will be asked to validate yourself through an email confirmation code. After this, you will see instructions to set up a authenticator app with a QR code that you scan with the app.
+Go to your profile and settings:  
+https://www.researchcatalogue.net/user/settings
+and click the "authenticator" tab:
+
+![2fa before setting up](images/2fa-0.png)
+
+The first time you access your admin account, you will be asked to validate yourself through an email confirmation code. 
+
+![Confirming the email](images/2fa-1.png)
+
+After this, you will see instructions to set up a authenticator app with a QR code that you scan with the app.
+
+![The second step of setting up 2fa](images/2fa-2.png)
 
 If you do not have an authenticator app yet, here are some suggestions:
 
