@@ -96,6 +96,8 @@ You will also be required to set up a second factor authenticator (2fa), see bel
 
 ### Second Factor Authentification (2FA)
 
+<span style="color:red">2FA will be enabled from December 2nd 2026</span>
+
 Portal admins need to set up a second factor authentication (2FA code). This will prevent unauthorized access if your email account or password is compromized. 
 
 Once enabled, in addition to your password, you will be asked for a 6-digit code when you log in. You can get the code from an app on your mobile device, which you will have to set up once.
