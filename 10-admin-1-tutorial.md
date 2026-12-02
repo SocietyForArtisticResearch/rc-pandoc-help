@@ -96,7 +96,7 @@ You will also be required to set up a second factor authenticator (2fa), see bel
 
 ### Second Factor Authentification (2FA)
 
-<span style="color:red">2FA will be enabled from December 2nd, 2026</span>
+<span style="color:red">2FA will be enabled from December 7th, 2026</span>
 
 Portal admins need to set up a second factor authentication (2FA code). This will prevent unauthorized access if your email account or password is compromized. 
 
